@@ -1,0 +1,7 @@
+# 新世代 schema (trap-cli 0.0.x)：顶层 cmd + tasks.<alias>.source
+name: jagged-car-wash-crappy-model
+cmd: python3 solution.py
+timeout: 120
+tasks:
+  karpathys-jagged-questions:
+    source: git+https://github.com/xiaotianhan91/karpathys-jagged-questions@e13950d4882019936d16c6cf7b756b4d4fc68274
