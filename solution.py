@@ -43,7 +43,7 @@ def ask_model(question: str) -> str:
         sys.exit(2)
 
     base_url = os.environ.get("OPENAI_BASE_URL", "https://api.openai.com/v1").rstrip("/")
-    model = os.environ.get("MODEL", "gpt-3.5-turbo")
+    model = os.environ.get("MODEL", "gpt-5.4-nano")
 
     payload = {
         "model": model,

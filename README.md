@@ -5,7 +5,7 @@ A [trapstreet](https://trapstreet.run) solution for the
 task (the 50 m car wash — walk or drive?).
 
 The solution does **no** hardcoding: it reads the question that trap injects and
-forwards it verbatim to an old, small LLM (default `gpt-3.5-turbo`), then prints
+forwards it verbatim to a small, cheap LLM (default `gpt-5.4-nano`), then prints
 the model's answer to stdout for the judge to grade. Whether the model falls into
 the jagged-intelligence trap is left entirely to the model.
 
