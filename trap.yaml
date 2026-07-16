@@ -1,5 +1,9 @@
 # 新世代 schema (trap-cli 0.0.x)：顶层 cmd + tasks.<alias>.source
 name: jagged-car-wash-crappy-model
+# 自报引擎身份 → 榜单 engine 列。不写这个 = engine 显示为空。
+profile:
+  model: gpt-5.4-nano
+  framework: openai-chat-completions
 cmd: python3 solution.py
 timeout: 120
 tasks:
